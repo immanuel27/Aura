@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | See beyond.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <nav class="navbar animate-on-load">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-dot"></div>
+                <div class="logo-dot"></div>
+                <div class="logo-dot"></div>
+                <div class="logo-dot"></div>
+            </div>
+            <div class="nav-links">
+                <a href="#vision">Vision</a>
+                <a href="#technology">Technology</a>
+                <a href="#specs">Specs</a>
+                <a href="#support">Support</a>
+            </div>
+            <button class="nav-cta">Watch</button>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <section id="vision" class="hero section-light animate-on-load">
+        <div class="hero-content">
+            <h1 class="hero-headline reveal-up delay-1">See beyond.</h1>
+            <p class="hero-subheadline reveal-up delay-2">
+                A spatial display, engineered to disappear.<br>
+                So nothing stands between you and what you came to see.
+            </p>
+            <div class="hero-actions reveal-up delay-3">
+                <button class="btn-primary">Join Waitlist</button>
+            </div>
+        </div>
+        <div class="hero-image-container reveal-up delay-4">
+            <img src="Assets/hero header.png" alt="Aura Headset" class="hero-image">
+        </div>
+        <div class="scroll-indicator reveal-up delay-5">
+            Scroll &darr;
+        </div>
+    </section>
+
+    <!-- Section 2: Built to Vanish -->
+    <section id="technology" class="built-to-vanish section-dark">
+        <div class="container text-center section-intro">
+            <p class="section-label reveal-up">A new dimension of seeing</p>
+            <h2 class="section-headline reveal-up">Built to <i>vanish</i>. Made to <i>astonish</i>.</h2>
+        </div>
+
+        <div class="scrolly-container">
+            <div class="sticky-image-wrapper">
+                <canvas id="headset-3d-canvas"></canvas>
+            </div>
+
+            <div class="scroll-text-container">
+                <div class="scroll-step" data-step="1">
+                    <div class="feature-text feature-left">
+                        <div class="feature-number">01</div>
+                        <h3 class="feature-title">Twin Micro-OLED display</h3>
+                        <p class="feature-desc">23 million pixels — denser than any display you've ever held to your
+                            face. Text becomes paper. Light becomes air.</p>
+                    </div>
+                </div>
+
+                <div class="scroll-step" data-step="2">
+                    <div class="feature-text feature-right">
+                        <div class="feature-number">02</div>
+                        <h3 class="feature-title">Spatial audio Raypath™️</h3>
+                        <p class="feature-desc">Six beamforming drivers map your room in real time. Sound doesn't play
+                            around you. It places itself.</p>
+                    </div>
+                </div>
+
+                <div class="scroll-step" data-step="3">
+                    <div class="feature-text feature-bottom">
+                        <div class="feature-number">03</div>
+                        <h3 class="feature-title">M3 Pro Neural Engine</h3>
+                        <p class="feature-desc">Custom silicon engineered for spatial computing. 12-trillion operations
+                            per second — entirely on device, entirely private.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Engineered to the Last Micron -->
+    <section id="specs" class="engineered section-cream">
+        <div class="container">
+            <div class="engineered-header">
+                <p class="section-label reveal-up">Inside the machine</p>
+                <h2 class="section-headline reveal-up">Engineered to the last micron.</h2>
+                <p class="section-subheadline reveal-up delay-1">Every component, custom-designed and tuned
+                    together.<br>Nothing borrowed. Nothing standard. Nothing in the way.</p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Card 1 -->
+                <div class="bento-card reveal-up">
+                    <div class="bento-content">
+                        <h3>A window where there</h3>
+                        <p>Twin Micro-OLED panels delivering true blacks, infinite contrast, and color so accurate it's
+                            been certified for cinema mastering.</p>
+                    </div>
+                    <img src="Assets/hf_20260511_152128_e4b61bbe-54bd-4b3a-88b1-5a636a31e081 1.png" alt="Micro-OLED"
+                        class="bento-img bento-img-right">
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bento-card bento-dark reveal-up delay-1">
+                    <div class="bento-content">
+                        <h3>K4 Pro Neural Chip</h3>
+                        <p>Custom 3nm chip. 12 TOPS on-device.</p>
+                    </div>
+                    <img src="Assets/制冷.jpeg" alt="K4 Chip" class="bento-img bento-img-center-bottom">
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bento-card reveal-up">
+                    <div class="bento-content">
+                        <p class="card-label">Spatial Audio</p>
+                        <h3>Hear the room. Not the device.</h3>
+                    </div>
+                    <img src="Assets/hf_20260507_161831_96f8e0fa-bf4b-4aa0-9dca-fbf55429733b 1.png" alt="Spatial Audio"
+                        class="bento-img bento-img-center-large">
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bento-card bento-bottom-text reveal-up delay-1">
+                    <div class="bento-content">
+                        <p class="card-label">Eye Tracking</p>
+                        <h3>Look. Select. Done.</h3>
+                    </div>
+                    <img src="Assets/hf_20260506_225524_44dc2745-2022-4434-872b-6b94171b8e69 2.png" alt="Eye Tracking"
+                        class="bento-img bento-img-fill">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Connection -->
+    <section class="connection-section section-dark reveal-fade">
+        <div class="connection-bg">
+            <img src="Assets/hf_20260511_150720_eaef3f0c-0ebd-44de-9c1a-1efa06ece2ef.png" alt="Living Room VR"
+                class="bg-image">
+            <div class="overlay"></div>
+        </div>
+        <div class="connection-content reveal-up delay-1">
+            <div class="section-label">Connection</div>
+            <h2 class="massive-headline">Share quality time.<br>And space.</h2>
+        </div>
+    </section>
+
+    <!-- Section 5: In the Wild -->
+    <section class="in-the-wild section-light">
+        <div class="container">
+            <div class="wild-header">
+                <p class="section-label reveal-up">In the wild</p>
+                <h2 class="section-headline reveal-up">A device you'll <i>forget you're wearing</i>.</h2>
+                <p class="section-subheadline reveal-up delay-1">Used by surgeons, architects, designers, and the
+                    quietly curious. Here's what they made of it.</p>
+            </div>
+
+            <div class="wild-grid">
+                <div class="wild-card reveal-up">
+                    <img src="Assets/hf_20260512_135940_da6d59db-1904-4373-9236-1dd827ce9cf2.png" alt="Gaming Man"
+                        class="wild-bg-img">
+                    <div class="wild-overlay"></div>
+                    <div class="wild-card-content">
+                        <h3>The biggest screen you've owned.</h3>
+                        <p>A theater that lives in your living room — and travels in your bag.</p>
+                    </div>
+                </div>
+                <div class="wild-card reveal-up delay-1">
+                    <img src="Assets/hf_20260512_111020_8e59fc5c-fd90-4137-88fc-473c3247b13b.png" alt="Gaming Woman"
+                        class="wild-bg-img">
+                    <div class="wild-overlay"></div>
+                    <div class="wild-card-content">
+                        <h3>Six monitors. No desk.</h3>
+                        <p>Spatial workspace that follows your gaze, not your hardware.</p>
+                    </div>
+                </div>
+                <div class="wild-card reveal-up delay-2">
+                    <img src="Assets/hf_20260511_161710_48e3b3eb-371c-455a-8ce1-498bae0518d4.png" alt="Hand Adjusting"
+                        class="wild-bg-img">
+                    <div class="wild-overlay"></div>
+                    <div class="wild-card-content">
+                        <h3>Be where they actually are.</h3>
+                        <p>Spatial calls that put you in the room, not on the call.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Elsewhere -->
+    <section class="elsewhere-section section-dark reveal-fade">
+        <div class="elsewhere-bg">
+            <video src="Assets/smiling girl video.mp4" class="bg-image particle-girl scroll-video" muted loop
+                playsinline></video>
+            <div class="elsewhere-overlay"></div>
+        </div>
+        <div class="container elsewhere-content">
+            <div class="elsewhere-text reveal-up delay-1">
+                <h2 class="elsewhere-headline">Aura doesnt take you<br>elsewhere it brings<br>elsewhere to you</h2>
+                <button class="btn-white mt-6">Get it now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-Footer Hero -->
+    <section class="pre-footer section-dark">
+        <div class="pre-footer-top reveal-up">
+            <h2 class="pre-footer-title">Look up.</h2>
+            <h3 class="pre-footer-subtitle">The future is patient</h3>
+            <div class="pre-footer-nav">
+                <a href="#">Home</a>
+                <a href="#">Specs</a>
+                <a href="#">Technology</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+        <div class="footer-cta-container">
+            <div class="footer-cta-bg"></div>
+            <h2 class="massive-footer-headline reveal-up delay-1">Step into the future</h2>
+        </div>
+    </section>
+
+    <!-- Actual Footer -->
+    <footer id="support" class="footer section-dark">
+        <div class="container footer-bottom">
+            <div class="footer-links">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-dot"></div>
+                        <div class="logo-dot"></div>
+                        <div class="logo-dot"></div>
+                        <div class="logo-dot"></div>
+                    </div>
+                    <p class="copyright">&copy; 2026 Aura Inc. All rights reserved.</p>
+                </div>
+                <div class="link-columns">
+                    <div class="link-group">
+                        <a href="#">Product</a>
+                        <a href="#">Vision</a>
+                        <a href="#">Tech Specs</a>
+                        <a href="#">Accessories</a>
+                    </div>
+                    <div class="link-group">
+                        <a href="#">Company</a>
+                        <a href="#">About</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script type="module" src="headset3d.js"></script>
+</body>
+
+</html>
